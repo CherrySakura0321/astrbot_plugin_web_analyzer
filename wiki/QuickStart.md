@@ -3,7 +3,7 @@
 ## 安装
 
 1. 在 AstrBot WebUI 的插件市场搜索「网页截图插件」，或使用仓库地址安装：
-   `https://github.com/Sakura520222/astrbot_plugin_web_analyzer`
+   `https://github.com/CherrySakura0321/astrbot_plugin_web_analyzer`
 2. 确认运行环境中已安装 Chrome、Edge 或 Chromium 之一（Docker 部署需在容器内安装）。
 3. 重载插件；依赖 `beautifulsoup4` 和 `lxml` 会自动安装。
 
