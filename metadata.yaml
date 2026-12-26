@@ -1,10 +1,10 @@
 # 插件元数据文件
 name: astrbot_plugin_web_analyzer
 display_name: 网页截图插件
-author: Sakura520222
+author: CherrySakura0321
 description: 自动识别聊天中的网页链接，支持命令和助手工具截图。可设置整页、视口、裁剪和加载等待方式。助手也可按需读取网页正文。
 version: 2.1.0
-repo: https://github.com/Sakura520222/astrbot_plugin_web_analyzer
+repo: https://github.com/CherrySakura0321/astrbot_plugin_web_analyzer
 astrbot_version: ">=4.27.0"
 support_platforms:
   - aiocqhttp

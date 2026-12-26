@@ -4,8 +4,8 @@
 
 # AstrBot 网页截图插件
 
-[![License](https://img.shields.io/github/license/Sakura520222/astrbot_plugin_web_analyzer)](LICENSE)
-[![Version](https://img.shields.io/github/v/release/Sakura520222/astrbot_plugin_web_analyzer?include_prereleases)](https://github.com/Sakura520222/astrbot_plugin_web_analyzer/releases)
+[![License](https://img.shields.io/github/license/CherrySakura0321/astrbot_plugin_web_analyzer)](LICENSE)
+[![Version](https://img.shields.io/github/v/release/CherrySakura0321/astrbot_plugin_web_analyzer?include_prereleases)](https://github.com/CherrySakura0321/astrbot_plugin_web_analyzer/releases)
 
 > 自动识别聊天中的网页链接，支持命令和助手工具截图。可设置整页、视口、裁剪和加载等待方式。助手也可按需读取网页正文。
 
@@ -13,7 +13,7 @@
 
 ## 安装
 
-在 AstrBot WebUI 的插件市场搜索“网页截图插件”，或使用[仓库地址](https://github.com/Sakura520222/astrbot_plugin_web_analyzer)安装（内部 ID 仍为 `astrbot_plugin_web_analyzer`，原位升级保留配置与数据）。最低兼容 AstrBot **4.27.0**。
+在 AstrBot WebUI 的插件市场搜索“网页截图插件”，或使用[仓库地址](https://github.com/CherrySakura0321/astrbot_plugin_web_analyzer)安装（内部 ID 仍为 `astrbot_plugin_web_analyzer`，原位升级保留配置与数据）。最低兼容 AstrBot **4.27.0**。
 
 截图功能需要在 AstrBot 所在的运行环境中安装 Chrome、Edge 或 Chromium。插件通过 CDP 直接使用系统浏览器，不会下载浏览器；Docker 部署时需在容器内安装。截图使用独立临时配置，不会读取日常浏览器的 Cookie 或登录状态。
 

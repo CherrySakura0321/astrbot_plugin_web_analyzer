@@ -3,7 +3,7 @@ name: Bug 反馈
 about: 报告插件使用中遇到的问题
 title: "[BUG] <请简要描述问题>"
 labels: bug
-assignees: Sakura520222
+assignees: CherrySakura0321
 
 ---
 
